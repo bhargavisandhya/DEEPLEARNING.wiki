@@ -8,21 +8,27 @@ Workflow:
 	Parameter setting
 	Calculation of loss and accuracy.
 Importing packages 
- 
+
 Defining parameters
+![](![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/Capture.PNG?raw=true)  )
  
 Data loading
- 
-Implementing the hidden layers
- 
+![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/Capture.PNG?raw=true)
 
 
 RUNNING THE MODEL
-CNN 
+
+CNN
+![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/out-cnn.PNG?raw=true) 
 Taken datasets
 In this I have taken 2500 datasets, to perform the experiment. 
 
 EVALUATION
- accuracy of about 0.836.  
+ accuracy of about 0.836. 
+![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/out-rnn.PNG?raw=true) 
+
+![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/out-cnn.PNG?raw=true)
  accuracy of about 0.804.  
 Rnn-0.558 
+
+![](https://github.com/bhargavisandhya/DEEPLEARNING/blob/master/deep%20learning%20-3/Documentation/out-rnn.PNG?raw=true)
